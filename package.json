@@ -1,17 +1,12 @@
 {
-  "name": "mundos-ia",
+  "name": "versos-ia",
   "version": "1.0.0",
-  "description": "Generador de mundos imaginarios con descripciones e imágenes mediante APIs.",
+  "description": "Generador de mundos, versos y audio con IA desde la consola.",
   "main": "src/index.js",
-  "scripts": {
-    "start": "node src/index.js",
-    "test": "node test/mundo.test.js"
-  },
-  "keywords": ["nodejs", "ia", "mundos", "generacion-de-imagenes"],
+  "scripts": { "start": "node src/index.js", "test": "node test/mundo.test.js" },
+  "keywords": ["nodejs", "ia", "poesia", "audio", "groq"],
   "author": "Estudiante SENA",
   "license": "MIT",
   "type": "commonjs",
-  "dependencies": {
-    "object-hash": "^3.0.0"
-  }
+  "dependencies": { "object-hash": "^3.0.0" }
 }

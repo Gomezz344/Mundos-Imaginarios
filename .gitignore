@@ -1,6 +1,11 @@
 node_modules/
 .env
 data/
+versos/
+audios/
 descripciones/
 imagenes/
+evidencias/*.wav
+evidencias/*.json
+evidencias/*.txt
 npm-debug.log*
